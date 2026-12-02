@@ -1,5 +1,4 @@
 
-/* GOOGLE FONT */
 * {
     margin: 0;
     padding: 0;
@@ -123,7 +122,7 @@ ul {
     color: var(--dark);
 }
 
-/* HERO */
+
 .hero {
     min-height: 580px;
     background:
