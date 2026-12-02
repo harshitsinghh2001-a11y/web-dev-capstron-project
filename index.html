@@ -4,237 +4,394 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="DreamEstate - Find your dream home with our premium property listings.">
-    <title>DreamEstate | Find Your Dream Home</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Find your dream home with EstateHub real estate listings.">
+    <title>EstateHub | Find Your Dream Home</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Skip Link -->
     <a href="#main" class="skip-link">Skip to main content</a>
 
-    <!-- HEADER -->
+    <!-- Header -->
     <header class="header">
         <div class="container navbar">
 
-            <a href="#" class="logo">Dream<span>Estate.</span></a>
+            <a href="#home" class="logo">
+                <span class="logo-icon">⌂</span> EstateHub
+            </a>
 
             <nav aria-label="Main navigation">
                 <ul class="nav-links">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#properties">Properties</a></li>
-                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#agents">Agents</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
 
-            <a href="#contact" class="nav-btn">Get Started</a>
+            <a href="#contact" class="nav-button">Get in Touch</a>
 
         </div>
     </header>
 
     <main id="main">
 
-        <!-- HERO SECTION -->
+        <!-- Hero Section -->
         <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="hero-tag">WELCOME TO DREAMESTATE</p>
+            <div class="hero-content container">
 
-                <h1>Find Your Dream <span>Home</span> Today</h1>
+                <span class="hero-label">YOUR PROPERTY, YOUR FUTURE</span>
+
+                <h1>Find Your Perfect <span>Dream Home</span></h1>
 
                 <p>
-                    Discover beautiful properties, luxury apartments
-                    and perfect homes for your lifestyle.
+                    Discover beautiful properties, explore amazing locations
+                    and find a place where your next chapter begins.
                 </p>
 
-                <a href="#properties" class="primary-btn">Explore Properties →</a>
+                <div class="hero-buttons">
+                    <a href="#properties" class="btn btn-primary">
+                        Explore Properties
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        Learn More
+                    </a>
+                </div>
+
             </div>
         </section>
 
-        <!-- SEARCH SECTION -->
+        <!-- Search Section -->
         <section class="search-section container">
-            <div class="search-heading">
-                <h2>Find Your Perfect Property</h2>
-                <p>Search properties according to your preferences.</p>
-            </div>
-
-            <form class="search-form" action="#" method="get">
+            <form class="search-form" action="#properties" method="get">
 
                 <div class="form-group">
                     <label for="location">Location</label>
-                    <select id="location" name="location">
-                        <option value="">Select Location</option>
-                        <option>Delhi</option>
-                        <option>Gurgaon</option>
-                        <option>Noida</option>
-                        <option>Mumbai</option>
-                    </select>
+                    <input type="text" id="location"
+                        name="location" placeholder="Enter city or location">
                 </div>
 
                 <div class="form-group">
                     <label for="type">Property Type</label>
                     <select id="type" name="type">
-                        <option value="">All Types</option>
-                        <option>Apartment</option>
-                        <option>Villa</option>
-                        <option>House</option>
+                        <option value="">All Properties</option>
+                        <option value="house">House</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="villa">Villa</option>
                     </select>
                 </div>
 
                 <div class="form-group">
                     <label for="budget">Maximum Budget</label>
                     <select id="budget" name="budget">
-                        <option value="">Select Budget</option>
-                        <option>₹50 Lakhs</option>
-                        <option>₹1 Crore</option>
-                        <option>₹2 Crore</option>
-                        <option>₹5 Crore</option>
+                        <option value="">Any Budget</option>
+                        <option value="5000000">₹50 Lakh</option>
+                        <option value="10000000">₹1 Crore</option>
+                        <option value="20000000">₹2 Crore</option>
                     </select>
                 </div>
 
-                <button type="submit" class="search-btn">Search</button>
+                <button type="submit" class="btn btn-primary search-btn">
+                    Search Home
+                </button>
 
             </form>
         </section>
 
-        <!-- PROPERTIES SECTION -->
-        <section class="properties section-padding" id="properties">
+        <!-- Properties Section -->
+        <section class="properties-section section-padding" id="properties">
             <div class="container">
 
                 <div class="section-heading">
-                    <p class="small-title">OUR PROPERTIES</p>
-                    <h2>Featured Properties</h2>
-                    <p>Explore our handpicked collection of beautiful homes.</p>
+                    <div>
+                        <span class="section-label">OUR PROPERTIES</span>
+                        <h2>Featured Properties</h2>
+                        <p>Explore our handpicked selection of premium homes.</p>
+                    </div>
+
+                    <a href="#contact" class="view-all">View All Properties →</a>
                 </div>
 
-                <div class="property-grid">
+                <div class="property-layout">
 
-                    <!-- PROPERTY 1 -->
-                    <article class="property-card">
-                        <div class="property-image">
-                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900"
-                                 alt="Modern luxury house with garden">
-                            <span class="property-label">For Sale</span>
-                        </div>
+                    <!-- Sidebar Filters -->
+                    <aside class="sidebar">
+                        <h3>Filter Properties</h3>
 
-                        <div class="property-info">
-                            <p class="location">📍 Gurgaon, Haryana</p>
-                            <h3>Modern Luxury Villa</h3>
-                            <h4>₹1.85 Crore</h4>
+                        <form action="#properties" method="get">
 
-                            <ul class="property-details">
-                                <li>🛏 4 Beds</li>
-                                <li>🛁 3 Baths</li>
-                                <li>📐 2500 Sq.Ft.</li>
-                            </ul>
+                            <div class="filter-group">
+                                <label for="city">City</label>
+                                <select id="city" name="city">
+                                    <option>All Cities</option>
+                                    <option>Gurugram</option>
+                                    <option>Delhi</option>
+                                    <option>Noida</option>
+                                    <option>Faridabad</option>
+                                </select>
+                            </div>
 
-                            <a href="#contact" class="card-btn">View Details →</a>
-                        </div>
-                    </article>
+                            <div class="filter-group">
+                                <label for="bedrooms">Bedrooms</label>
+                                <select id="bedrooms" name="bedrooms">
+                                    <option>Any</option>
+                                    <option>1 Bedroom</option>
+                                    <option>2 Bedrooms</option>
+                                    <option>3 Bedrooms</option>
+                                    <option>4+ Bedrooms</option>
+                                </select>
+                            </div>
 
-                    <!-- PROPERTY 2 -->
-                    <article class="property-card">
-                        <div class="property-image">
-                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
-                                 alt="Contemporary apartment with modern interior">
-                            <span class="property-label">For Sale</span>
-                        </div>
+                            <div class="filter-group">
+                                <label for="price">Price Range</label>
+                                <select id="price" name="price">
+                                    <option>Any Price</option>
+                                    <option>Below ₹50 Lakh</option>
+                                    <option>₹50 Lakh - ₹1 Crore</option>
+                                    <option>₹1 - ₹2 Crore</option>
+                                    <option>Above ₹2 Crore</option>
+                                </select>
+                            </div>
 
-                        <div class="property-info">
-                            <p class="location">📍 Noida, Uttar Pradesh</p>
-                            <h3>Premium Family Apartment</h3>
-                            <h4>₹95 Lakhs</h4>
+                            <fieldset class="filter-group">
+                                <legend>Property Status</legend>
 
-                            <ul class="property-details">
-                                <li>🛏 3 Beds</li>
-                                <li>🛁 2 Baths</li>
-                                <li>📐 1800 Sq.Ft.</li>
-                            </ul>
+                                <label class="check-label">
+                                    <input type="checkbox" name="status" value="sale">
+                                    For Sale
+                                </label>
 
-                            <a href="#contact" class="card-btn">View Details →</a>
-                        </div>
-                    </article>
+                                <label class="check-label">
+                                    <input type="checkbox" name="status" value="rent">
+                                    For Rent
+                                </label>
+                            </fieldset>
 
-                    <!-- PROPERTY 3 -->
-                    <article class="property-card">
-                        <div class="property-image">
-                            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900"
-                                 alt="Elegant modern house exterior">
-                            <span class="property-label">For Rent</span>
-                        </div>
+                            <button type="reset" class="reset-btn">
+                                Reset Filters
+                            </button>
 
-                        <div class="property-info">
-                            <p class="location">📍 Delhi, India</p>
-                            <h3>Elegant Modern House</h3>
-                            <h4>₹45,000 / Month</h4>
+                        </form>
+                    </aside>
 
-                            <ul class="property-details">
-                                <li>🛏 3 Beds</li>
-                                <li>🛁 2 Baths</li>
-                                <li>📐 1600 Sq.Ft.</li>
-                            </ul>
+                    <!-- Property Grid -->
+                    <div class="property-grid">
 
-                            <a href="#contact" class="card-btn">View Details →</a>
-                        </div>
-                    </article>
+                        <article class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"
+                                    alt="Modern luxury house with landscaped garden">
+                                <span class="status">For Sale</span>
+                            </div>
 
+                            <div class="property-info">
+                                <span class="property-type">Luxury House</span>
+                                <h3>Modern Family Villa</h3>
+                                <p class="location">📍 Golf Course Road, Gurugram</p>
+                                <h2>₹1.85 Crore</h2>
+
+                                <div class="property-details">
+                                    <span>🛏 4 Beds</span>
+                                    <span>🛁 3 Baths</span>
+                                    <span>📐 2400 sqft</span>
+                                </div>
+
+                                <a href="#contact" class="details-link">
+                                    View Details →
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"
+                                    alt="Contemporary apartment with modern architecture">
+                                <span class="status">For Sale</span>
+                            </div>
+
+                            <div class="property-info">
+                                <span class="property-type">Apartment</span>
+                                <h3>Premium City Apartment</h3>
+                                <p class="location">📍 Sector 62, Noida</p>
+                                <h2>₹95 Lakh</h2>
+
+                                <div class="property-details">
+                                    <span>🛏 3 Beds</span>
+                                    <span>🛁 2 Baths</span>
+                                    <span>📐 1600 sqft</span>
+                                </div>
+
+                                <a href="#contact" class="details-link">
+                                    View Details →
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800"
+                                    alt="Beautiful modern villa with swimming pool">
+                                <span class="status rent">For Rent</span>
+                            </div>
+
+                            <div class="property-info">
+                                <span class="property-type">Luxury Villa</span>
+                                <h3>Elegant Pool Villa</h3>
+                                <p class="location">📍 DLF Phase 2, Gurugram</p>
+                                <h2>₹75,000 / Month</h2>
+
+                                <div class="property-details">
+                                    <span>🛏 5 Beds</span>
+                                    <span>🛁 4 Baths</span>
+                                    <span>📐 3000 sqft</span>
+                                </div>
+
+                                <a href="#contact" class="details-link">
+                                    View Details →
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800"
+                                    alt="Stylish house with a beautiful interior">
+                                <span class="status">For Sale</span>
+                            </div>
+
+                            <div class="property-info">
+                                <span class="property-type">Family House</span>
+                                <h3>Elegant Family Home</h3>
+                                <p class="location">📍 South Delhi, Delhi</p>
+                                <h2>₹2.20 Crore</h2>
+
+                                <div class="property-details">
+                                    <span>🛏 4 Beds</span>
+                                    <span>🛁 3 Baths</span>
+                                    <span>📐 2200 sqft</span>
+                                </div>
+
+                                <a href="#contact" class="details-link">
+                                    View Details →
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800"
+                                    alt="Modern apartment interior with spacious living room">
+                                <span class="status rent">For Rent</span>
+                            </div>
+
+                            <div class="property-info">
+                                <span class="property-type">Apartment</span>
+                                <h3>Modern Studio Apartment</h3>
+                                <p class="location">📍 Sector 15, Faridabad</p>
+                                <h2>₹25,000 / Month</h2>
+
+                                <div class="property-details">
+                                    <span>🛏 2 Beds</span>
+                                    <span>🛁 1 Bath</span>
+                                    <span>📐 950 sqft</span>
+                                </div>
+
+                                <a href="#contact" class="details-link">
+                                    View Details →
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800"
+                                    alt="Beautiful contemporary home surrounded by greenery">
+                                <span class="status">For Sale</span>
+                            </div>
+
+                            <div class="property-info">
+                                <span class="property-type">Independent House</span>
+                                <h3>Green Garden Residence</h3>
+                                <p class="location">📍 Sohna Road, Gurugram</p>
+                                <h2>₹1.25 Crore</h2>
+
+                                <div class="property-details">
+                                    <span>🛏 3 Beds</span>
+                                    <span>🛁 2 Baths</span>
+                                    <span>📐 1800 sqft</span>
+                                </div>
+
+                                <a href="#contact" class="details-link">
+                                    View Details →
+                                </a>
+                            </div>
+                        </article>
+
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- ABOUT SECTION -->
-        <section class="about section-padding" id="about">
-            <div class="container about-grid">
+        <!-- About Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container about-content">
 
                 <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1000"
-                         alt="Beautiful modern home interior">
+                    <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1000"
+                        alt="Beautiful modern luxury home interior">
                 </div>
 
-                <div class="about-content">
-                    <p class="small-title">ABOUT DREAMESTATE</p>
-                    <h2>Making Your Dream Home a Reality</h2>
+                <div class="about-text">
+                    <span class="section-label">ABOUT ESTATEHUB</span>
+                    <h2>Helping You Find a Place to Call Home</h2>
 
                     <p>
-                        DreamEstate is a modern real estate platform
-                        helping people find their perfect homes.
-                        We provide quality properties, trusted agents
-                        and a simple property searching experience.
+                        EstateHub makes finding your dream property simple.
+                        We connect buyers, renters and property owners with
+                        quality real estate opportunities.
                     </p>
 
-                    <ul class="about-list">
-                        <li>✔ Verified property listings</li>
-                        <li>✔ Professional real estate agents</li>
-                        <li>✔ Affordable property options</li>
-                        <li>✔ Customer support and guidance</li>
+                    <ul>
+                        <li>✓ Verified property listings</li>
+                        <li>✓ Professional real estate agents</li>
+                        <li>✓ Transparent property information</li>
+                        <li>✓ Personalized customer support</li>
                     </ul>
 
-                    <a href="#contact" class="primary-btn">Contact Us</a>
+                    <a href="#contact" class="btn btn-primary">
+                        Contact Our Team
+                    </a>
                 </div>
 
             </div>
         </section>
 
-        <!-- AGENTS SECTION -->
-        <section class="agents section-padding" id="agents">
+        <!-- Agents Section -->
+        <section class="agents-section section-padding" id="agents">
             <div class="container">
 
-                <div class="section-heading">
-                    <p class="small-title">OUR TEAM</p>
-                    <h2>Meet Our Agents</h2>
-                    <p>Our experienced professionals are ready to help you.</p>
+                <div class="section-heading centered">
+                    <div>
+                        <span class="section-label">MEET OUR TEAM</span>
+                        <h2>Our Professional Agents</h2>
+                        <p>Get expert guidance from our experienced team.</p>
+                    </div>
                 </div>
 
-                <div class="agent-grid">
+                <div class="agents-grid">
 
                     <article class="agent-card">
                         <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=500"
-                             alt="Portrait of real estate agent Rahul Sharma">
+                            alt="Portrait of real estate agent Rahul Sharma">
                         <h3>Rahul Sharma</h3>
                         <p>Senior Property Consultant</p>
                         <a href="#contact">Contact Agent →</a>
@@ -242,7 +399,7 @@
 
                     <article class="agent-card">
                         <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500"
-                             alt="Portrait of real estate agent Priya Verma">
+                            alt="Portrait of real estate agent Priya Verma">
                         <h3>Priya Verma</h3>
                         <p>Real Estate Specialist</p>
                         <a href="#contact">Contact Agent →</a>
@@ -250,7 +407,7 @@
 
                     <article class="agent-card">
                         <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=500"
-                             alt="Portrait of real estate agent Amit Kumar">
+                            alt="Portrait of real estate agent Amit Kumar">
                         <h3>Amit Kumar</h3>
                         <p>Property Advisor</p>
                         <a href="#contact">Contact Agent →</a>
@@ -260,24 +417,53 @@
             </div>
         </section>
 
-        <!-- CONTACT SECTION -->
-        <section class="contact section-padding" id="contact">
-            <div class="container contact-grid">
+        <!-- Testimonials -->
+        <section class="testimonial-section section-padding">
+            <div class="container testimonial-content">
+
+                <span class="section-label">CLIENT EXPERIENCES</span>
+                <h2>What Our Customers Say</h2>
+
+                <div class="testimonial-grid">
+
+                    <article class="testimonial-card">
+                        <p>
+                            "EstateHub helped me find my dream home.
+                            The entire process was simple and smooth."
+                        </p>
+                        <h3>— Aman Gupta</h3>
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <p>
+                            "Excellent property options and professional
+                            agents. I had a great experience."
+                        </p>
+                        <h3>— Neha Singh</h3>
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container contact-content">
 
                 <div class="contact-info">
-                    <p class="small-title">GET IN TOUCH</p>
+                    <span class="section-label">GET IN TOUCH</span>
                     <h2>Let's Find Your Dream Property</h2>
 
                     <p>
-                        Have questions about a property?
-                        Send us your details and our team will contact you.
+                        Have questions? Send us a message and our team
+                        will help you explore the right property.
                     </p>
 
-                    <ul>
-                        <li>📍 Gurgaon, Haryana, India</li>
-                        <li>📞 +91 98765 43210</li>
-                        <li>✉ info@dreamestate.com</li>
-                    </ul>
+                    <p>📧 Email: info@estatehub.com</p>
+                    <p>📞 Phone: +91 98765 43210</p>
+                    <p>📍 Location: Gurugram, Haryana, India</p>
                 </div>
 
                 <form class="contact-form" action="#" method="post">
@@ -286,22 +472,22 @@
 
                     <label for="name">Full Name</label>
                     <input type="text" id="name" name="name"
-                           placeholder="Enter your name" required>
+                        placeholder="Enter your name" required>
 
                     <label for="email">Email Address</label>
                     <input type="email" id="email" name="email"
-                           placeholder="Enter your email" required>
+                        placeholder="Enter your email" required>
 
                     <label for="phone">Phone Number</label>
                     <input type="tel" id="phone" name="phone"
-                           placeholder="Enter your phone number" required>
+                        placeholder="Enter your phone number" required>
 
                     <label for="message">Your Message</label>
-                    <textarea id="message" name="message"
-                              rows="4" placeholder="Write your message..."
-                              required></textarea>
+                    <textarea id="message" name="message" rows="5"
+                        placeholder="Tell us what property you are looking for..."
+                        required></textarea>
 
-                    <button type="submit" class="search-btn">
+                    <button type="submit" class="btn btn-primary">
                         Submit Inquiry
                     </button>
 
@@ -312,43 +498,49 @@
 
     </main>
 
-    <!-- FOOTER -->
+    <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-grid">
+        <div class="container footer-content">
 
-            <div>
-                <a href="#" class="logo footer-logo">Dream<span>Estate.</span></a>
-                <p>Your trusted partner for finding beautiful homes.</p>
+            <div class="footer-about">
+                <a href="#home" class="logo footer-logo">⌂ EstateHub</a>
+                <p>
+                    Your trusted partner in finding the perfect
+                    property for your future.
+                </p>
             </div>
 
-            <div>
+            <div class="footer-links">
                 <h3>Quick Links</h3>
                 <ul>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#properties">Properties</a></li>
-                    <li><a href="#about">About</a></li>
+                    <li><a href="#about">About Us</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
 
-            <div>
+            <div class="footer-links">
                 <h3>Follow Us</h3>
+
                 <div class="social-links">
-                    <a href="https://facebook.com" aria-label="Facebook">
+                    <a href="https://www.facebook.com/" aria-label="Facebook">
                         <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V4c-.3 0-1.3-.1-2.4-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.5v3h2.7v8z"/>
+                            <path d="M14 8h3V4h-3c-3 0-5 2-5 5v2H6v4h3v6h4v-6h3l1-4h-4V9c0-.7.3-1 1-1z"/>
                         </svg>
                     </a>
-                    <a href="https://instagram.com" aria-label="Instagram">
+
+                    <a href="https://www.instagram.com/" aria-label="Instagram">
                         <svg viewBox="0 0 24 24" aria-hidden="true">
                             <rect x="3" y="3" width="18" height="18" rx="5"/>
                             <circle cx="12" cy="12" r="4"/>
-                            <circle cx="17.5" cy="6.5" r="1"/>
+                            <circle cx="18" cy="6" r="1"/>
                         </svg>
                     </a>
-                    <a href="https://linkedin.com" aria-label="LinkedIn">
+
+                    <a href="https://www.linkedin.com/" aria-label="LinkedIn">
                         <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M5 8H2v13h3zm-1.5-6a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6M22 13.5c0-3.5-1.9-5.1-4.5-5.1a3.9 3.9 0 0 0-3.5 1.9V8h-3v13h3v-7.2c0-1.9.4-3.7 2.7-3.7s2.3 2.1 2.3 3.8V21h3z"/>
+                            <path d="M5 9v10M5 5v.1M10 19v-6a3 3 0 0 1 6 0v6M10 9v10M3 9h4"/>
                         </svg>
                     </a>
                 </div>
@@ -357,8 +549,10 @@
         </div>
 
         <div class="copyright">
-            <p>© 2026 DreamEstate. All Rights Reserved. | Designed by Harshit Singh</p>
+            <p>© 2026 EstateHub. All Rights Reserved.</p>
+            <p>Designed with HTML5 & CSS3.</p>
         </div>
+
     </footer>
 
 </body>
